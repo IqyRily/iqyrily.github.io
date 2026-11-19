@@ -75,12 +75,10 @@ body {
   height: 72vw;
   top: -18%;
   left: -14%;
-  background: radial-gradient(
-    circle,
-    rgba(0, 168, 255, 0.16) 0%,
-    rgba(0, 168, 255, 0.05) 40%,
-    transparent 70%
-  );
+  background: radial-gradient(circle,
+      rgba(0, 168, 255, 0.16) 0%,
+      rgba(0, 168, 255, 0.05) 40%,
+      transparent 70%);
 }
 
 .aura-lavender {
@@ -88,12 +86,10 @@ body {
   height: 70vw;
   bottom: -22%;
   right: -14%;
-  background: radial-gradient(
-    circle,
-    rgba(158, 30, 240, 0.16) 0%,
-    rgba(158, 30, 240, 0.05) 42%,
-    transparent 70%
-  );
+  background: radial-gradient(circle,
+      rgba(158, 30, 240, 0.16) 0%,
+      rgba(158, 30, 240, 0.05) 42%,
+      transparent 70%);
 }
 
 .aura-gold {
@@ -102,12 +98,10 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(
-    circle,
-    rgba(250, 198, 45, 0.1) 0%,
-    rgba(255, 120, 22, 0.05) 40%,
-    transparent 70%
-  );
+  background: radial-gradient(circle,
+      rgba(250, 198, 45, 0.1) 0%,
+      rgba(255, 120, 22, 0.05) 40%,
+      transparent 70%);
 }
 
 /* Outer Galaxy Dust — scales proportionally with viewport */
@@ -282,20 +276,24 @@ body {
 
 /* Lightweight GPU Keyframes */
 @keyframes crownFloat {
+
   0%,
   100% {
     transform: rotate(-16deg) translateY(0px);
   }
+
   50% {
     transform: rotate(-13deg) translateY(-4px);
   }
 }
 
 @keyframes twinkleOpacity {
+
   0%,
   100% {
     opacity: 0.6;
   }
+
   50% {
     opacity: 1;
   }
@@ -303,6 +301,7 @@ body {
 
 /* Reduced Motion Accessibility */
 @media (prefers-reduced-motion: reduce) {
+
   .twinkle-a,
   .twinkle-b,
   .twinkle-c,
