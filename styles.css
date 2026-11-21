@@ -155,7 +155,7 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: clamp(12px, 2.4vh, 48px);
+  gap: 0;
   max-width: min(90vw, 64vw);
   width: 100%;
   padding: clamp(16px, 3vw, 64px);
@@ -163,10 +163,11 @@ body {
 }
 
 .persona-handle {
-  margin: 0 0 clamp(4px, 0.6vh, 14px);
+  margin: 0 0 -0.32em;
   font-family: 'Fredoka', sans-serif;
   font-size: clamp(1.15rem, 1.9vw, 4rem);
   font-weight: 600;
+  line-height: 1;
   letter-spacing: 0.04em;
   color: var(--logo-blue-soft);
 }
@@ -222,7 +223,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: clamp(8px, 0.75vw, 18px);
-  margin-top: clamp(4px, 0.8vh, 18px);
+  margin-top: clamp(44px, 8vh, 140px);
   padding: clamp(5px, 0.45vw, 10px) clamp(11px, 0.95vw, 22px);
   border-radius: 9999px;
   font-family: 'Fredoka', 'Quicksand', sans-serif;
@@ -304,13 +305,13 @@ body {
 
   .center-hero {
     max-width: 94%;
-    gap: 14px;
+    gap: 0;
     padding: 12px 6px;
   }
 
   .persona-handle {
     font-size: clamp(1.2rem, 4.8vw, 1.55rem);
-    margin-bottom: 2px;
+    margin-bottom: -0.28em;
   }
 
   .persona-name {
@@ -324,7 +325,7 @@ body {
   }
 
   .github-profile-btn {
-    margin-top: 4px;
+    margin-top: 42px;
     padding: 6px 14px;
     gap: 9px;
     font-size: clamp(0.72rem, 3vw, 0.84rem);
